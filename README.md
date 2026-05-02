@@ -11,16 +11,16 @@
 
 ---
 
-### 👨‍💻 About Me
+###  About Me
 
-- 🎓 I am currently pursuing higher technical education in IT and Data Science.
-- 💻 My primary focus is on building scalable, user-centric web and mobile applications using **React**, **Next.js**, and **React Native**.
-- ⚙️ I also have strong experience working across the stack, developing APIs and backend architectures with **NestJS** and **Express.js**.
-- 🏋️‍♂️ When I'm not at my keyboard, I'm an active powerlifter (currently bench pressing 180kg!) or exploring the creative concepts of art therapy and psychology.
+-  I am currently pursuing higher technical education in IT and Data Science.
+-  My primary focus is on building scalable, user-centric web and mobile applications using **React**, **Next.js**, and **React Native**.
+-  I also have strong experience working across the stack, developing APIs and backend architectures with **NestJS** and **Express.js**.
+-  When I'm not at my keyboard, I'm an active powerlifter (currently bench pressing 180kg!) or exploring the creative concepts of art therapy and psychology.
 
 ---
 
-### 🛠️ Tech Stack
+###  Tech Stack
 
 **Frontend & Mobile:**
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
@@ -38,7 +38,7 @@
 
 ---
 
-### 📈 GitHub Stats
+###  GitHub Stats
 
 <p align="center">
   <!-- Замініть YOUR_GITHUB_USERNAME на ваш реальний нікнейм на GitHub -->
