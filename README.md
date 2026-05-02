@@ -41,6 +41,5 @@
 ###  GitHub Stats
 
 <p align="center">
-  <!-- Замініть YOUR_GITHUB_USERNAME на ваш реальний нікнейм на GitHub -->
   <img src="https://github-readme-stats.vercel.app/api?username=terzievIvan&show_icons=true&theme=radium&hide_border=true" alt="GitHub Stats" />
 </p>
